@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://tetsunekko.github.io/sitemap.xml
+Sitemap: https://tetsunekko.github.io/holotcgtw/sitemap.xml
